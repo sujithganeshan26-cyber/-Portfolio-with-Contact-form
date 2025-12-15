@@ -1,0 +1,91 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+body{
+        background-image: url(sky2.avif);
+        background-repeat: no-repeat;
+        background-size: cover;
+        font-style: initial;
+} 
+header{
+    text-align: center;
+}
+nav{
+    padding: 10px;
+}
+nav a{
+   text-decoration: none; 
+   padding: 20px; 
+}
+nav a:hover{
+    color: rgb(116, 23, 37);
+    
+}
+#short{
+    color: rgb(128, 30, 26);
+    padding: 50;
+}
+#about-sec{
+    padding: 50px;    
+}
+#project-sec{
+     padding: 50px; 
+      color: rgb(128, 30, 26);
+}
+#project{
+   padding: 10px 10px; 
+   display: flex;
+   margin: 50px;
+}
+#sd1,#sd2,#sd3,#sd4{ 
+    border-radius: 50px;
+    border: 2px solid;
+    padding: 30px;
+    margin: 20px;
+}
+#sd1:hover,#sd2:hover,#sd3:hover,#sd4:hover{
+    transform: scale(1.07);
+    cursor: pointer;
+}
+#Contact-sec{
+    padding: 50px;
+    color: rgb(128, 30, 26);
+}
+label{
+     display: block;
+}
+select{
+    background-color: cornflowerblue;
+}
+form{
+    text-align: center;
+    border: 5px solid rgba(43, 41, 65, 0.273);
+    border-radius: 30px;
+    width:300px;  
+    margin-left:550px ;
+    padding-left: 50px;
+    padding-right: 50px;
+} 
+#Contactfrom-sec{
+    padding:50px;
+    color: rgb(128, 30, 26);
+}
+label span{
+    color: red;
+}
+.b1{
+background-color: rgb(19, 92, 229);
+cursor:pointer ;
+color: ghostwhite;
+border-radius: 20px;
+padding: 10px 10px;
+border: 0;
+}
+#footer{
+    text-align: center;
+    border: 3px;
+}
+#bod{
+    color: rgb(209, 130, 11);
+}
